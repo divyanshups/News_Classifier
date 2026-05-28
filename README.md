@@ -48,7 +48,7 @@ news-classifier/
 ## Run Locally
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/divyanshups/News_Classifier
 cd news-classifier
 pip install -r requirements.txt
 uvicorn app:app --reload
